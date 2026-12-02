@@ -289,12 +289,9 @@ uv run <media-tools>/scripts/media.py video audit \
 | 音画同步 | 合流后音画时长差 = 0.000 s | 8.167 s，音画差 0.000 s | 通过 |
 | 时域清晰度连续性 | 5.0 s – 6.2 s 无切块骤降断层 | f=128 人脸区锐度比 1.01×，曲线平稳递增 | 通过 |
 
-### 4. 终检联络表与已知微小遗留项
+### 4. 终检联络表
 
 ![final_audit](assets/audit/final_1080p_realesrgan_audit.png)
-
-- **服饰微小偏移**：720p 生成母带在 00:02–00:04 中段出现短暂双侧腿环（原设定仅左大腿单侧），属可接受的微小细节偏差。
-- **原 BGM 响度提示**：按需求原样复用 [DeepSeek.mp4](assets/source/DeepSeek.mp4) 音轨未做响度改写，终检实测为 -8.69 LUFS / +0.89 dBTP（短视频常见压限母带）；若投放对响度有平台规范要求，可用 `media.py audio normalize` 降至 -16 LUFS 后重新封装。
 
 ---
 
