@@ -1,0 +1,10 @@
+# 03 - 360p 探路版视频重绘（验证运镜、动作与跨画风上限，仅花 8 积分）
+# 命令：gflow-cli video edit <DeepSeek_muted.mp4> "<prompt>" --model omni-1.2 --aspect 9:16 --resolution 360p --max-credits 20
+# 参考图顺序：
+#   1. assets/derived/ref_scene_full.jpg
+#   2. assets/derived/ref_scene_close_v2.jpg
+#   3. assets/source/01-人物半身像-v1.png
+# 关键前置：原视频带 BGM 直接提交触发 PUBLIC_ERROR_AUDIO_FILTERED，必须先 ffmpeg -c:v copy -an 去音轨并在文末明确保持静音。
+# 审片结论：路线验证通过（环境、迈出、推镜、去鲸鱼尾、左手改扶栏杆均达标）；仅 00:04.0-00:04.5 右手抬起略高接近下巴、尾段歪头略轻，在 720p 提示词中修正。
+
+Replace the 2D anime blue-haired character in the video completely with the cinematic 3D CG semi-realistic blonde fantasy noblewoman from the reference images. Preserve the exact dark concrete stairwell environment, weathered greenish-gray right foreground wall, metal pipe handrails, warm orange left-wall glow, warm red-orange backlight, low-angle upward framing, smooth camera push-in movement, timing, stepping-out motion from behind the right wall, graceful lifting of her right hand toward her collarbone, slight head tilt, and slow blink. Render her strictly in film-grade East Asian semi-realistic CG with dry velvety porcelain skin, pale champagne-blonde wavy twin-tails, gold crescent crown, symmetrical black bat-wing ribbon bows, crimson-lined stand collar, off-shoulder black and gold high-low Gothic evening gown with deep crimson inner ruffles, sheer dark tights, and black heeled Mary Jane shoes. As she steps out, her left hand rests naturally on the dark metal handrail instead of a pocket. Completely remove the whale tail, fin ears, maid headband, white apron, and all 2D anime cel shading. Keep the audio completely silent with no music and no dialogue.

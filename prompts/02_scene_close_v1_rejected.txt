@@ -1,0 +1,10 @@
+# 02 - 同场景胸上特写参考图（v1，废弃）
+# 命令：gflow-cli image i2i --model nano-pro --aspect 9:16 -n 1
+# 参考图顺序：
+#   1. assets/derived/src_frame-03-f174.png
+#   2. assets/source/01-人物半身像-v1.png
+#   3. assets/derived/ref_scene_full.jpg（错误引入的全景锚点）
+# 结果：成图不合格，已废弃。
+# 复盘：把全景图作为第 3 参考传入后，模型把广角楼梯的绿墙与左橙墙拉进了特写，同时被 01 半身像吸回了正面对称站姿，丢失了原帧 3/4 侧身、向左歪头和左手垂放栏杆的姿态。
+
+Cinematic 3D CG semi-realistic chest-up close-up portrait in a dark concrete stairwell. Replace the character in image 1 with the exact fantasy blonde noblewoman from image 2 and image 3, keeping the exact close-up framing, low-angle upward gaze, slight head tilt, dark stairwell background, right metal handrail, and warm orange-red backlight glowing on the right side behind her from image 1. Keep her exact face, calm melancholic crystal-blue almond eyes, dry velvety porcelain skin, pointed elf ears, long wavy pale champagne-blonde twin-tails, gold crescent crown, symmetrical black bows with bat wings, crimson-lined black stand collar, black lace neck ribbon with gold moon-phase emblem, off-shoulder black and gold Gothic bodice with white organza ruffles, and gold waist emblem from image 2 and image 3. Pose strictly matching image 1: her right hand gracefully raised near her collarbone just below the neck ribbon, left hand lowered near the right handrail, looking steadily into the camera with closed soft rosy lips. Match the moody low-key stairwell lighting and realistic fabric and hair rendering of image 3. Strictly no 2D anime shading and no apron.

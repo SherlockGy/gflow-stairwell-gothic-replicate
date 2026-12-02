@@ -1,0 +1,9 @@
+# 01 - 同场景全身参考图（v1，已选用 -> assets/derived/ref_scene_full.jpg）
+# 命令：gflow-cli image i2i --model nano-pro --aspect 9:16 -n 1
+# 参考图顺序：
+#   1. assets/derived/src_frame-01-f54.png（楼梯构图、低机位透视、冷暖打光与站姿基准）
+#   2. assets/source/01-人物半身像-v1.png（面部、发型、皇冠与立领基准）
+#   3. assets/derived/char_front_body.png（全身哥特长裙、黑丝、单侧腿环与高跟鞋基准）
+# 结果：成功（768x1376），无鲸鱼尾、无 2D 质感、楼梯冷暖光与角色细节一次达标。
+
+Cinematic 3D CG semi-realistic portrait in a dark narrow concrete stairwell. Replace the character in image 1 with the fantasy blonde noblewoman from image 2 wearing the full black and gold Gothic evening gown, sheer dark tights, and black heeled shoes from image 3. Keep the exact stairwell architecture, metal pipe handrails, cracked greenish-gray right wall, dark upper stairs, warm orange diagonal light on the left wall, and warm red-orange backlight behind her from image 1. Keep her exact face, blue eyes, pointed elf ears, long wavy pale blonde twin-tails, gold crescent crown, bat-wing ribbon bows, and crimson-lined stand collar from image 2. Full-body low-angle stance on the stairs matching image 1, looking calmly down at the camera, left hand resting on the right metal handrail, right hand relaxed at her side. Realistic moody lighting on velvet fabric, metallic gold embroidery, and porcelain skin. Remove the tail and all 2D anime shading.

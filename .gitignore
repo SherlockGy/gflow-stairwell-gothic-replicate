@@ -1,0 +1,17 @@
+# 本地过程目录（含中间视频、392 张序列帧、未选用候选图与调试临时文件，均不上传）
+inputs/
+refs/
+outputs/
+
+# 模型权重与环境变量（不上传大权重与密钥）
+*.pth
+*.safetensors
+.env
+.env.*
+
+# 系统与 Python 缓存文件
+.DS_Store
+._*
+__pycache__/
+*.pyc
+.venv/

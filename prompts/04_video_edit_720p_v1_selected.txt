@@ -1,0 +1,13 @@
+# 04 - 720p 正式母带视频重绘（已选用，消耗 24 积分，后续经本机 RealESRGAN 超分至 1080p）
+# 命令：gflow-cli video edit <DeepSeek_muted.mp4> "<prompt>" --model omni-1.2 --aspect 9:16 --resolution 720p --max-credits 60
+# 参考图顺序：
+#   1. assets/derived/ref_scene_full.jpg
+#   2. assets/derived/ref_scene_close_v2.jpg
+#   3. assets/source/01-人物半身像-v1.png
+# 相对 360p 版的三处针对性微调：
+#   1. 约束右手抬起停在锁骨与领结下方，不靠近下巴（keep the hand low near the chest and collarbone, not near the chin）
+#   2. 强调向左轻歪头保持到特写尾段（slight head tilt toward viewer's left held gently through the close-up）
+#   3. 补充左大腿蕾丝腿环与金色徽记描述
+# 审片结论：196 帧（720x1280 @ 24fps，8.167s）整体达标，右手高度已修正，动作、运镜、眨眼与光影均符合验收要求。
+
+Replace the 2D anime blue-haired character in the video completely with the cinematic 3D CG semi-realistic blonde fantasy noblewoman from the reference images. Preserve the exact dark concrete stairwell environment, weathered greenish-gray right foreground wall, metal pipe handrails, warm orange left-wall glow, warm red-orange backlight, low-angle upward framing, smooth camera push-in movement, timing, stepping-out motion from behind the right wall, slight head tilt toward viewer's left held gently through the close-up, and slow blink. Render her strictly in film-grade East Asian semi-realistic CG with dry velvety porcelain skin, pale champagne-blonde wavy twin-tails, gold crescent crown, symmetrical black bat-wing ribbon bows, crimson-lined stand collar, off-shoulder black and gold high-low Gothic evening gown with deep crimson inner ruffles, sheer dark tights with a single black lace band and gold emblem on her left thigh, and black heeled Mary Jane shoes. As she steps out, her left hand rests naturally on the dark metal handrail instead of a pocket. During the push-in, she raises her right hand gracefully to rest lightly just below her collarbone and neck bow (keep the hand low near the chest and collarbone, not near the chin). Completely remove the whale tail, fin ears, maid headband, white apron, and all 2D anime cel shading. Keep the audio completely silent with no music and no dialogue.
